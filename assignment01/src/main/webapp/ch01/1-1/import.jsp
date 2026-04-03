@@ -1,0 +1,27 @@
+<%--
+  Created by IntelliJ IDEA.
+  User: kimse
+  Date: 26. 4. 2.
+  Time: 오후 8:18
+  To change this template use File | Settings | File Templates.
+--%>
+<%@ page language="java" contentType="text/html;charset=UTF-8"
+         pageEncoding="UTF-8"%>
+<%@ page import="java.text.SimpleDateFormat"%>
+<%@ page import="java.util.Date"%>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>page 지시어 - import 속성</title>
+</head>
+<body>
+    <h1> 20231553-김성민 </h1>
+    <%
+    Date today = new Date();
+    SimpleDateFormat dateFormat = new SimpleDateFormat("yyyy-MM-dd");
+    String todayStr = dateFormat.format(today);
+    out.println("오늘 날짜 : " + todayStr);
+    %>
+  </body>
+</html>
